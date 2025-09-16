@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Appointment Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f9f9f9;
+    }
+    h2 {
+      text-align: center;
+    }
+    form {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 10px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Information Needed for Booking Appointments</h2>
+<form>
+  <label>Date</label>
+  <input type="date" name="date">
+
+  <label>Taken By</label>
+  <input type="text" name="taken_by">
+
+  <label>Contact Name/Surname</label>
+  <input type="text" name="contact_name">
+
+  <label>Contact Phone</label>
+  <input type="tel" name="contact_phone">
+
+  <label>Contact Relationship</label>
+  <input type="text" name="contact_relationship">
+
+  <label>Immigration Document of Parent/Guardian</label>
+  <select name="immigration_doc">
+    <option>PR</option>
+    <option>RC</option>
+    <option>SP</option>
+    <option>WP</option>
+  </select>
+
+  <label>Expiry Date</label>
+  <input type="date" name="expiry_date">
+
+  <label>Previous Attendance in Canadian Schools?</label>
+  <select name="previous_attendance">
+    <option>Yes</option>
+    <option>No</option>
+  </select>
+
+  <label>Date Student(s) Landed in Canada</label>
+  <input type="date" name="landed_date">
+
+  <h3>Parent Information</h3>
+  <label>Father’s Surname</label>
+  <input type="text" name="father_surname">
+
+  <label>Father’s Given Name</label>
+  <input type="text" name="father_given">
+
+  <label>Mother’s Surname</label>
+  <input type="text" name="mother_surname">
+
+  <label>Mother’s Given Name</label>
+  <input type="text" name="mother_given">
+
+  <h3>Family Address</h3>
+  <label>Apartment #</label>
+  <input type="text" name="apartment">
+
+  <label>Family Address</label>
+  <textarea name="address"></textarea>
+
+  <label>Postal Code</label>
+  <input type="text" name="postal_code">
+
+  <label>Family Phone</label>
+  <input type="tel" name="family_phone">
+
+  <label>Home Language</label>
+  <input type="text" name="home_language">
+
+  <label>Catholic?</label>
+  <select name="catholic">
+    <option>Yes</option>
+    <option>No</option>
+  </select>
+
+  <h3>Student Information</h3>
+  <label>Student’s Surname</label>
+  <input type="text" name="student1_surname">
+
+  <label>Student’s Given Name</label>
+  <input type="text" name="student1_given">
+
+  <label>Gender</label>
+  <select name="student1_gender">
+    <option>M</option>
+    <option>F</option>
+  </select>
+
+  <label>Date of Birth</label>
+  <input type="date" name="student1_dob">
+
+  <label>Birth Country</label>
+  <input type="text" name="student1_birth_country">
+
+  <label>Last Grade Completed</label>
+  <input type="text" name="student1_last_grade">
+
+  <label>School Year</label>
+  <select name="student1_school_year">
+    <option>This Year</option>
+    <option>Next Year</option>
+  </select>
+
+  <label>Program</label>
+  <input type="text" name="student1_program">
+
+  <h3>Additional</h3>
+  <label>Potential Limited Formal Schooling Profile?</label>
+  <select name="limited_schooling">
+    <option>No</option>
+    <option>Yes</option>
+  </select>
+
+  <label>If YES, Describe</label>
+  <textarea name="schooling_description"></textarea>
+
+  <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
